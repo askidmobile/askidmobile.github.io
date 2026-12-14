@@ -1,5 +1,7 @@
 # Askid — статьи и заметки
 
+[Telegram-канал](https://t.me/ArchTeamAI) · [X (Twitter)](https://x.com/askid_mobile)
+
 Исходники личного сайта [askidmobile.github.io](https://askidmobile.github.io). Сайт собирается Jekyll и публикуется через GitHub Pages.
 
 ## Как опубликовать статью
